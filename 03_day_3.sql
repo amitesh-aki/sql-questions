@@ -1,7 +1,7 @@
 SELECT * FROM orders;
 SELECT * FROM returns;
 
--- 1- write a sql to get all the orders where customers name has "a" as second character and "d" as fourth character (58 rows)
+-- 1- write a sql to get all the orders where customers name has "a" as second character and "d" as fourth character (58 rows) 
 SELECT *
 FROM orders
 WHERE customer_name like '_a_d%';
