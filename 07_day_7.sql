@@ -62,7 +62,7 @@ insert into drivers values('dri_2', '12:15', '12:30', 'f','g'),('dri_2', '13:30'
 SELECT * FROM drivers;
 
 --lead function window
-SELECT id, COUNT(1) as total_rides,
+SELECT id, COUNT(1) AS total_rides,
 	SUM(CASE WHEN end_loc = next_start_location THEN 1 ELSE 0 END ) AS profit_rides
 FROM (
 SELECT *,
